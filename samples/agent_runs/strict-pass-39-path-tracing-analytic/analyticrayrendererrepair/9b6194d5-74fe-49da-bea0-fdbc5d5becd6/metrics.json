@@ -1,0 +1,11 @@
+{
+  "llm_calls_count": 8,
+  "reward": 1.0,
+  "schema_version": "1",
+  "selection_priority": 0,
+  "selection_source": "main",
+  "task_id": "strict-pass-39-20260805/path-tracing/analyticrayrendererrepair",
+  "total_completion_tokens": 4709,
+  "total_prompt_tokens": 72745,
+  "trial_id": "9b6194d5-74fe-49da-bea0-fdbc5d5becd6"
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.7",
+  "trajectory_id": "ebfdc48b0af672d0b4072af7d2ec30779baa828b5c6d1c8364f9df2781a33732",
+  "session_id": "51bb5242-92b4-4e43-aecf-95911f908fd4",
+  "metadata": {
+    "task_id": "analyticshadowrayrenderer",
+    "agent_name": "terminus-2",
+    "agent_version": "1.0",
+    "final_state": "succeeded",
+    "reward": {
+      "passed": 1.0
+    },
+    "error": null,
+    "verifier_name": null,
+    "verifier_rewards": null
+  },
+  "steps": [
+    {
+      "step_id": "main",
+      "llm_call_count": 7,
+      "is_copied_context": false,
+      "messages": [
+        {
+          "role": "assistant",
+          "content": "",
+          "name": null,
+          "tool_calls": null,
+          "tool_call_id": null
+        }
+      ],
+      "reasoning_content": null,
+      "tool_calls": null,
+      "metrics": {
+        "input_tokens": 59944,
+        "output_tokens": 5551,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "thinking_tokens": 0,
+        "cost_usd": 0.0
+      }
+    }
+  ]
+}

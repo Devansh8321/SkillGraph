@@ -1,0 +1,90 @@
+{
+  "name": "strict-pass-39-path-tracing-analytic",
+  "description": "Seed-family style bundle: analytic path-tracing task variants (strict-pass-39) with 4 Harbor trials each for SkillGraph Stage A ingest.",
+  "seed_theme": "path-tracing/analytic-ray",
+  "sources": {
+    "tasks": "/Users/devansh/Desktop/Work/terminal runs/strict-pass-39-tasks-with-solutions-20260805/tasks/path-tracing",
+    "agent_runs": "/Users/devansh/Desktop/Work/exports/strict-pass-39-20260805-glm51-n4-raw-harbor-tb2-v2/agent_runs/strict-pass-39-20260805/path-tracing"
+  },
+  "layout": "Harbor-style: <task_slug>/instruction.md + <task_slug>/<trial_uuid>/trajectory.json",
+  "n_tasks": 6,
+  "n_trials": 24,
+  "tasks": [
+    {
+      "task_slug": "analyticrayrendererrepair",
+      "instruction_md": "/Users/devansh/Desktop/Work/SkillGraph/samples/agent_runs/strict-pass-39-path-tracing-analytic/analyticrayrendererrepair/instruction.md",
+      "n_trials": 4,
+      "trial_ids": [
+        "1a7bda59-f7c2-4560-a052-3c64ceeb93f7",
+        "9b6194d5-74fe-49da-bea0-fdbc5d5becd6",
+        "cb3532ca-159f-4da0-9cfb-695389933377",
+        "f515c9a9-416f-41ff-b767-035dd53424a6"
+      ],
+      "family_key_hint": "path-tracing/analyticrayrendererrepair"
+    },
+    {
+      "task_slug": "analyticrayrenderershadowvalidation",
+      "instruction_md": "/Users/devansh/Desktop/Work/SkillGraph/samples/agent_runs/strict-pass-39-path-tracing-analytic/analyticrayrenderershadowvalidation/instruction.md",
+      "n_trials": 4,
+      "trial_ids": [
+        "10147dcb-f14e-4dd2-aec6-a4235a510490",
+        "67032ce2-3285-45c0-b436-a682386e9339",
+        "ae27bdff-1c54-44c8-9d0e-ad8fbd1514fb",
+        "d138b52f-f838-4122-825d-7e9221e14757"
+      ],
+      "family_key_hint": "path-tracing/analyticrayrenderershadowvalidation"
+    },
+    {
+      "task_slug": "analyticrayrenderershadowvalidation2",
+      "instruction_md": "/Users/devansh/Desktop/Work/SkillGraph/samples/agent_runs/strict-pass-39-path-tracing-analytic/analyticrayrenderershadowvalidation2/instruction.md",
+      "n_trials": 4,
+      "trial_ids": [
+        "3bd5373e-0936-4b46-bfb4-7b91e3b19465",
+        "57ed20d8-fac2-4ffd-9483-217e25660766",
+        "7bf183db-65c1-4602-8b47-42f7ad39564b",
+        "f29e8d70-234e-46f6-a310-668cd8f28056"
+      ],
+      "family_key_hint": "path-tracing/analyticrayrenderershadowvalidation2"
+    },
+    {
+      "task_slug": "analyticraytracelabrenderer",
+      "instruction_md": "/Users/devansh/Desktop/Work/SkillGraph/samples/agent_runs/strict-pass-39-path-tracing-analytic/analyticraytracelabrenderer/instruction.md",
+      "n_trials": 4,
+      "trial_ids": [
+        "1ed4c6f3-2f90-4083-8a25-4c9bb9a00a4c",
+        "4aee89a2-984e-4ae1-a3d0-c3b62fb00a22",
+        "51105bd3-8589-4658-96af-afd146a97f34",
+        "6973ead7-7f05-4c86-ab87-1370872698fd"
+      ],
+      "family_key_hint": "path-tracing/analyticraytracelabrenderer"
+    },
+    {
+      "task_slug": "analyticraytracercappedcylindervalidation",
+      "instruction_md": "/Users/devansh/Desktop/Work/SkillGraph/samples/agent_runs/strict-pass-39-path-tracing-analytic/analyticraytracercappedcylindervalidation/instruction.md",
+      "n_trials": 4,
+      "trial_ids": [
+        "2106c31b-26a1-471b-9020-8c4b29ef472b",
+        "33257c18-4914-4a77-8d63-f993d81b9261",
+        "4bfa8c47-ce51-4863-a743-531ce7aabd20",
+        "c306f84a-a569-4075-95be-c2827b89b57b"
+      ],
+      "family_key_hint": "path-tracing/analyticraytracercappedcylindervalidation"
+    },
+    {
+      "task_slug": "analyticshadowrayrenderer",
+      "instruction_md": "/Users/devansh/Desktop/Work/SkillGraph/samples/agent_runs/strict-pass-39-path-tracing-analytic/analyticshadowrayrenderer/instruction.md",
+      "n_trials": 4,
+      "trial_ids": [
+        "51bb5242-92b4-4e43-aecf-95911f908fd4",
+        "d482f370-1b46-4ae5-b42c-c7c1d38b870b",
+        "e651076e-14b5-4b56-90d1-e55878c3ccee",
+        "efddad44-b0a6-4bcc-9c43-88c4943ca266"
+      ],
+      "family_key_hint": "path-tracing/analyticshadowrayrenderer"
+    }
+  ],
+  "ingest": {
+    "command": "skillgraph --db data/path_tracing_analytic.sqlite ingest samples/agent_runs/strict-pass-39-path-tracing-analytic",
+    "notes": "discover_trial_dirs rglob's trajectory.json; instruction.md resolved from task slug parent."
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "batch_id": "693e33f5-20d1-4a9a-9e6f-6ce198dfb121",
+  "failure_message": null,
+  "failure_reason": null,
+  "finished_at": "2026-08-05T18:46:07.966850+00:00",
+  "result": {
+    "agent": {
+      "mode": "in-box",
+      "model": {
+        "hf_execution": "local-vllm",
+        "local_server": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "name": "glm-5.1",
+        "provider": "openai",
+        "region": null,
+        "source": "api",
+        "tier": null
+      },
+      "name": "terminus-2",
+      "version": "1.0"
+    },
+    "aggregate_reward": 1.0,
+    "artifacts_prefix": null,
+    "atif_schema_version": "1.7",
+    "atif_sha256": "509acd3c62fb04ba41e940d871777b9e4c312f1ea82b6b1f87f0ed31e9bc417c",
+    "atif_size_bytes": 1038,
+    "atif_uri": "s3://trajectories/bbce1c49-8d6b-429c-a338-de37a6b533b7/c306f84a-a569-4075-95be-c2827b89b57b/atif.json",
+    "config": {
+      "agent_model": {
+        "hf_execution": "local-vllm",
+        "local_server": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "name": "glm-5.1",
+        "provider": "openai",
+        "region": null,
+        "source": "api",
+        "tier": null
+      },
+      "agent_name": "terminus-2",
+      "agent_timeout_multiplier": 1.0,
+      "baseline_network_policy_override": null,
+      "delete_env": true,
+      "env_build_timeout_multiplier": 1.0,
+      "extra_mcp_servers": [],
+      "extra_skills": [],
+      "family_run": null,
+      "force_build": false,
+      "override_agent_timeout_sec": null,
+      "override_env_build_timeout_sec": null,
+      "override_verifier_timeout_sec": null,
+      "request_params": {},
+      "retry": {
+        "backoff": {
+          "base_sec": 30.0,
+          "jitter": 0.2,
+          "max_sec": 600.0,
+          "multiplier": 2.0
+        },
+        "max_attempts": 3,
+        "retry_on": [
+          "gateway_error",
+          "provider_transport_disconnect",
+          "node_setup_health"
+        ]
+      },
+      "schema_version": "1",
+      "skip_verifier": false,
+      "submit_priority": 100,
+      "verifier_env_mode": null,
+      "verifier_timeout_multiplier": 1.0
+    },
+    "cost_usd": 0.0,
+    "failure_message": null,
+    "failure_reason": null,
+    "finished_at": "2026-08-05T18:46:07.879876Z",
+    "id": "c306f84a-a569-4075-95be-c2827b89b57b",
+    "reward": {
+      "passed": 1.0
+    },
+    "schema_version": "1",
+    "started_at": "2026-08-05T18:42:48.871142Z",
+    "state": "succeeded",
+    "steps": [
+      {
+        "artifacts": [
+          {
+            "blocked_reason": null,
+            "bucket": "artifacts",
+            "content_hash": "sha256:84c2f5358270220a1a0c328aad540e9625a718af24a0a134f30f1988fd9e9091",
+            "key": "bbce1c49-8d6b-429c-a338-de37a6b533b7/c306f84a-a569-4075-95be-c2827b89b57b/main/.loom/agent/trajectory.json",
+            "share_status": "shared",
+            "size": 58964,
+            "step_name": "main"
+          },
+          {
+            "blocked_reason": null,
+            "bucket": "artifacts",
+            "content_hash": "sha256:bb6f22b3fedcadd93d860c80d40274b16e93255e3ccc985edd6e2f1ced67780d",
+            "key": "bbce1c49-8d6b-429c-a338-de37a6b533b7/c306f84a-a569-4075-95be-c2827b89b57b/main/.loom/verifier/script.log",
+            "share_status": "shared",
+            "size": 839,
+            "step_name": "main"
+          },
+          {
+            "blocked_reason": null,
+            "bucket": "artifacts",
+            "content_hash": "sha256:72194e4e4d78f1b9f712272ed55ad911b325d73d686668aefb265cb414468a9a",
+            "key": "bbce1c49-8d6b-429c-a338-de37a6b533b7/c306f84a-a569-4075-95be-c2827b89b57b/main/.loom/verifier/script.log.meta.json",
+            "share_status": "shared",
+            "size": 267,
+            "step_name": "main"
+          },
+          {
+            "blocked_reason": null,
+            "bucket": "artifacts",
+            "content_hash": "sha256:beab521f8140bc1bb881d50a5f83f3a292a1ac1049d83fffa847748a66e769ad",
+            "key": "bbce1c49-8d6b-429c-a338-de37a6b533b7/c306f84a-a569-4075-95be-c2827b89b57b/main/.loom/verifier/output.json",
+            "share_status": "shared",
+            "size": 124,
+            "step_name": "main"
+          }
+        ],
+        "artifacts_uri": "s3://artifacts/bbce1c49-8d6b-429c-a338-de37a6b533b7/c306f84a-a569-4075-95be-c2827b89b57b/main/",
+        "error": null,
+        "finished_at": "2026-08-05T18:46:07.566266Z",
+        "started_at": "2026-08-05T18:43:02.348889Z",
+        "step_name": "main",
+        "verifier_result": {
+          "checks": [
+            {
+              "detail": {},
+              "duration_sec": null,
+              "message": null,
+              "name": "terminal-bench-test.sh",
+              "passed": true,
+              "score": null
+            }
+          ],
+          "confidence": null,
+          "error": null,
+          "rewards": {
+            "passed": 1.0
+          },
+          "structured": {
+            "exit_code": 0,
+            "loom_verifier_audit": {
+              "artifacts": [
+                {
+                  "kind": "stdout_stderr",
+                  "path": ".loom/verifier/script.log",
+                  "truncated": false
+                },
+                {
+                  "kind": "meta",
+                  "path": ".loom/verifier/script.log.meta.json"
+                },
+                {
+                  "kind": "scoring_json",
+                  "path": ".loom/verifier/output.json"
+                }
+              ],
+              "duration_sec": 1.2380620039766654,
+              "kept_bytes": 839,
+              "original_bytes": 839,
+              "persisted": true,
+              "return_code": 0,
+              "schema_version": "1",
+              "summary": ": packaging>=22 in /usr/local/lib/python3.13/site-packages (from pytest->-r /tests/requirements.txt (line 1)) (26.3)\nRequirement already satisfied: pluggy<2,>=1.5 in /usr/local/lib/python3.13/site-packages (from pytest->-r /tests/requirements.txt (line 1)) (1.6.0)\nRequirement already satisfied: pygments>=2.7.2 in /usr/local/lib/python3.13/site-packages (from pytest->-r /tests/requirements.txt (line 1)) (2.20.0)\n..                                                                       [100%]\n2 passed in 0.31s",
+              "truncated": false
+            },
+            "reward": 1
+          }
+        }
+      }
+    ],
+    "task_checksum": "c8c9a82c5099c6a28bf60c14dddb34a9c7db0049cb2240ad7d46b0f562792844",
+    "task_id": "analyticraytracercappedcylindervalidation",
+    "team_id": "bbce1c49-8d6b-429c-a338-de37a6b533b7",
+    "trajectory_sha256": "5b8e16ef98d30acc8187a1e34f246ef4bb5fd70b66283812fdd0239e71ff0ab5",
+    "trajectory_size_bytes": 78785,
+    "trajectory_uri": "s3://trajectories/bbce1c49-8d6b-429c-a338-de37a6b533b7/c306f84a-a569-4075-95be-c2827b89b57b/events.jsonl"
+  },
+  "reward": 1.0,
+  "schema_version": "1",
+  "started_at": "2026-08-05T18:42:48.872906+00:00",
+  "state": "succeeded",
+  "task_id": "strict-pass-39-20260805/path-tracing/analyticraytracercappedcylindervalidation",
+  "trial_id": "c306f84a-a569-4075-95be-c2827b89b57b"
+}

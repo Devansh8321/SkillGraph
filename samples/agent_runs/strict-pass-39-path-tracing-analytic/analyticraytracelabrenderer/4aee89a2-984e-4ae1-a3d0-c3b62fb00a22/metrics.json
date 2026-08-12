@@ -1,0 +1,11 @@
+{
+  "llm_calls_count": 8,
+  "reward": 1.0,
+  "schema_version": "1",
+  "selection_priority": 0,
+  "selection_source": "main",
+  "task_id": "strict-pass-39-20260805/path-tracing/analyticraytracelabrenderer",
+  "total_completion_tokens": 4187,
+  "total_prompt_tokens": 88225,
+  "trial_id": "4aee89a2-984e-4ae1-a3d0-c3b62fb00a22"
+}

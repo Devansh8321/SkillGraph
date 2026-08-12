@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+.eggs/
+dist/
+build/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local env / secrets
+.venv/
+.env
+.DS_Store
+
+# Runtime artifacts (regenerable)
+data/*.sqlite
+data/*.sqlite-*
+data/*.bak*
+data/*.bak-*
+output/
+runs/
+hf_home/
+*.log
+
+# Large reference binaries (keep local)
+*.pdf

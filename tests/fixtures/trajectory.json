@@ -1,0 +1,59 @@
+{
+  "schema_version": "harbor-tb2-v2-projection",
+  "task_id": "fixture/task",
+  "agent_name": "fixture-agent",
+  "agent_version": "1",
+  "steps": [
+    {
+      "is_initial_prompt": true,
+      "message": "Task Description:\nFix the configuration and verify the service.\n\nCurrent terminal state:\n$",
+      "prompt_id": "prompt-1",
+      "source": "user",
+      "step_id": "1"
+    },
+    {
+      "analysis": "The configured port appears wrong.",
+      "completion_state": "continue",
+      "gateway_request_id": "gateway-1",
+      "message": "Inspect and repair the configuration.",
+      "observation": "New Terminal Output:\nport=8080\nservice healthy",
+      "observation_metadata": {"capture_source": "incremental", "completeness": "full"},
+      "parse_state": "ok",
+      "plan": "Read, edit, and probe.",
+      "reasoning_content": "Need to change the port.",
+      "source": "agent",
+      "step_id": "2",
+      "tool_calls": [
+        {
+          "arguments": {"duration": 0.1, "keystrokes": "sed -i 's/9090/8080/' config.ini\n"},
+          "function_name": "bash_command",
+          "tool_call_id": "call-1"
+        },
+        {
+          "arguments": {"duration": 1.0, "keystrokes": "./healthcheck\n"},
+          "function_name": "bash_command",
+          "tool_call_id": "call-2"
+        }
+      ],
+      "turn_id": "turn-1"
+    },
+    {
+      "analysis": "Done.",
+      "completion_state": "complete",
+      "gateway_request_id": "gateway-2",
+      "message": "Complete.",
+      "observation": "Current terminal state: ready to grade",
+      "observation_metadata": {"capture_source": "incremental", "completeness": "full"},
+      "parse_state": "ok",
+      "plan": "Finish.",
+      "reasoning_content": "The service is healthy.",
+      "source": "agent",
+      "step_id": "3",
+      "tool_calls": [
+        {"arguments": {}, "function_name": "mark_task_complete", "tool_call_id": "call-3"}
+      ],
+      "turn_id": "turn-2"
+    }
+  ]
+}
+

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.7",
+  "trajectory_id": "d9550d69bc9b8704d2715ea549555b7b892bebf7615461dab2b91968ffa078f4",
+  "session_id": "9b6194d5-74fe-49da-bea0-fdbc5d5becd6",
+  "metadata": {
+    "task_id": "analyticrayrendererrepair",
+    "agent_name": "terminus-2",
+    "agent_version": "1.0",
+    "final_state": "succeeded",
+    "reward": {
+      "passed": 1.0
+    },
+    "error": null,
+    "verifier_name": null,
+    "verifier_rewards": null
+  },
+  "steps": [
+    {
+      "step_id": "main",
+      "llm_call_count": 8,
+      "is_copied_context": false,
+      "messages": [
+        {
+          "role": "assistant",
+          "content": "",
+          "name": null,
+          "tool_calls": null,
+          "tool_call_id": null
+        }
+      ],
+      "reasoning_content": null,
+      "tool_calls": null,
+      "metrics": {
+        "input_tokens": 72745,
+        "output_tokens": 4709,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "thinking_tokens": 0,
+        "cost_usd": 0.0
+      }
+    }
+  ]
+}

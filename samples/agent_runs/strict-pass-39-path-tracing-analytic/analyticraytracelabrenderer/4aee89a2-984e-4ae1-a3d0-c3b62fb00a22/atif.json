@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.7",
+  "trajectory_id": "fc180f3756595e437b04a476a663e8c859361932cba2153840a785994793d64b",
+  "session_id": "4aee89a2-984e-4ae1-a3d0-c3b62fb00a22",
+  "metadata": {
+    "task_id": "analyticraytracelabrenderer",
+    "agent_name": "terminus-2",
+    "agent_version": "1.0",
+    "final_state": "succeeded",
+    "reward": {
+      "passed": 1.0
+    },
+    "error": null,
+    "verifier_name": null,
+    "verifier_rewards": null
+  },
+  "steps": [
+    {
+      "step_id": "main",
+      "llm_call_count": 8,
+      "is_copied_context": false,
+      "messages": [
+        {
+          "role": "assistant",
+          "content": "",
+          "name": null,
+          "tool_calls": null,
+          "tool_call_id": null
+        }
+      ],
+      "reasoning_content": null,
+      "tool_calls": null,
+      "metrics": {
+        "input_tokens": 88225,
+        "output_tokens": 4187,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "thinking_tokens": 0,
+        "cost_usd": 0.0
+      }
+    }
+  ]
+}

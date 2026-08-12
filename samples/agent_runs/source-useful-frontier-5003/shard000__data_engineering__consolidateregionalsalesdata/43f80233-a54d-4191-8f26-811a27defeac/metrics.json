@@ -1,0 +1,8 @@
+{
+  "input_tokens": 35749,
+  "llm_call_count": 8,
+  "output_tokens": 16834,
+  "reward": null,
+  "task_id": "source-useful-frontier-5003/shard000__data_engineering__consolidateregionalsalesdata",
+  "trial_id": "43f80233-a54d-4191-8f26-811a27defeac"
+}

@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skillgraph-mvp"
+version = "0.2.0"
+description = "Scenario/skill induction from Harbor terminal-agent trial trajectories"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+embed = [
+    "torch",
+    "sentence-transformers>=3.0.0",
+]
+cluster = [
+    "numpy",
+    "scipy",
+    "networkx>=3.0",
+]
+merge-judge = [
+    "torch",
+    "transformers>=4.40.0",
+    "accelerate",
+]
+
+[project.scripts]
+skillgraph = "skillgraph.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+

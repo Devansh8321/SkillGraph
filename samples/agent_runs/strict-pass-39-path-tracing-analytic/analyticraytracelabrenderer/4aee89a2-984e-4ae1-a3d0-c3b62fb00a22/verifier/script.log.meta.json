@@ -1,0 +1,11 @@
+{
+  "schema_version": "1",
+  "truncated": false,
+  "original_bytes": 839,
+  "kept_bytes": 839,
+  "return_code": 0,
+  "script_path": "/app/verifier/run.sh",
+  "duration_sec": 1.137456677000955,
+  "driver_truncated": false,
+  "log_path": ".loom/verifier/script.log"
+}

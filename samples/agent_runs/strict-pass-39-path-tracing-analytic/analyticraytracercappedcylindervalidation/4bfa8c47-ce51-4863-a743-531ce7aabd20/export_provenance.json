@@ -1,0 +1,13 @@
+{
+  "benchmark_provenance": null,
+  "bridge_revision": "1.0",
+  "harbor_compat_sha": "527d50deb63a5d279e8c20593c18a2cbc7f61f9e",
+  "join_validation": {
+    "errors": [],
+    "ok": true
+  },
+  "loom_runtime_revision": "1.0",
+  "parser_name": "json",
+  "schema_version": "1",
+  "trial_id": "4bfa8c47-ce51-4863-a743-531ce7aabd20"
+}

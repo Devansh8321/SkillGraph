@@ -1,0 +1,185 @@
+{
+  "reward": 1.0,
+  "schema_version": "1",
+  "task_id": "strict-pass-39-20260805/path-tracing/analyticrayrenderershadowvalidation2",
+  "trial_id": "3bd5373e-0936-4b46-bfb4-7b91e3b19465",
+  "verifier_output": {
+    "agent": {
+      "mode": "in-box",
+      "model": {
+        "hf_execution": "local-vllm",
+        "local_server": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "name": "glm-5.1",
+        "provider": "openai",
+        "region": null,
+        "source": "api",
+        "tier": null
+      },
+      "name": "terminus-2",
+      "version": "1.0"
+    },
+    "aggregate_reward": 1.0,
+    "artifacts_prefix": null,
+    "atif_schema_version": "1.7",
+    "atif_sha256": "2f8e1588266492d164c955dcfa5b28a271804158f3278a305a232153e9d5674e",
+    "atif_size_bytes": 1034,
+    "atif_uri": "s3://trajectories/bbce1c49-8d6b-429c-a338-de37a6b533b7/3bd5373e-0936-4b46-bfb4-7b91e3b19465/atif.json",
+    "config": {
+      "agent_model": {
+        "hf_execution": "local-vllm",
+        "local_server": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "name": "glm-5.1",
+        "provider": "openai",
+        "region": null,
+        "source": "api",
+        "tier": null
+      },
+      "agent_name": "terminus-2",
+      "agent_timeout_multiplier": 1.0,
+      "baseline_network_policy_override": null,
+      "delete_env": true,
+      "env_build_timeout_multiplier": 1.0,
+      "extra_mcp_servers": [],
+      "extra_skills": [],
+      "family_run": null,
+      "force_build": false,
+      "override_agent_timeout_sec": null,
+      "override_env_build_timeout_sec": null,
+      "override_verifier_timeout_sec": null,
+      "request_params": {},
+      "retry": {
+        "backoff": {
+          "base_sec": 30.0,
+          "jitter": 0.2,
+          "max_sec": 600.0,
+          "multiplier": 2.0
+        },
+        "max_attempts": 3,
+        "retry_on": [
+          "provider_transport_disconnect",
+          "gateway_error",
+          "node_setup_health"
+        ]
+      },
+      "schema_version": "1",
+      "skip_verifier": false,
+      "submit_priority": 100,
+      "verifier_env_mode": null,
+      "verifier_timeout_multiplier": 1.0
+    },
+    "cost_usd": 0.0,
+    "failure_message": null,
+    "failure_reason": null,
+    "finished_at": "2026-08-05T18:49:07.737783Z",
+    "id": "3bd5373e-0936-4b46-bfb4-7b91e3b19465",
+    "reward": {
+      "passed": 1.0
+    },
+    "schema_version": "1",
+    "started_at": "2026-08-05T18:42:48.819578Z",
+    "state": "succeeded",
+    "steps": [
+      {
+        "artifacts": [
+          {
+            "blocked_reason": null,
+            "bucket": "artifacts",
+            "content_hash": "sha256:74678f4497ff20507f1018b5be30bced94b2ccd513a786797aac723fb269c856",
+            "key": "bbce1c49-8d6b-429c-a338-de37a6b533b7/3bd5373e-0936-4b46-bfb4-7b91e3b19465/main/.loom/agent/trajectory.json",
+            "share_status": "shared",
+            "size": 72308,
+            "step_name": "main"
+          },
+          {
+            "blocked_reason": null,
+            "bucket": "artifacts",
+            "content_hash": "sha256:6160dc4978fdb8b161a5763b2151a83c2ee9463688320c183d2dc92588d338fe",
+            "key": "bbce1c49-8d6b-429c-a338-de37a6b533b7/3bd5373e-0936-4b46-bfb4-7b91e3b19465/main/.loom/verifier/script.log",
+            "share_status": "shared",
+            "size": 1393,
+            "step_name": "main"
+          },
+          {
+            "blocked_reason": null,
+            "bucket": "artifacts",
+            "content_hash": "sha256:b3d34dd03071dfe6f2e504f3fdc84449ae6c28e5faa7d3f45428818ecb624316",
+            "key": "bbce1c49-8d6b-429c-a338-de37a6b533b7/3bd5373e-0936-4b46-bfb4-7b91e3b19465/main/.loom/verifier/script.log.meta.json",
+            "share_status": "shared",
+            "size": 267,
+            "step_name": "main"
+          },
+          {
+            "blocked_reason": null,
+            "bucket": "artifacts",
+            "content_hash": "sha256:beab521f8140bc1bb881d50a5f83f3a292a1ac1049d83fffa847748a66e769ad",
+            "key": "bbce1c49-8d6b-429c-a338-de37a6b533b7/3bd5373e-0936-4b46-bfb4-7b91e3b19465/main/.loom/verifier/output.json",
+            "share_status": "shared",
+            "size": 124,
+            "step_name": "main"
+          }
+        ],
+        "artifacts_uri": "s3://artifacts/bbce1c49-8d6b-429c-a338-de37a6b533b7/3bd5373e-0936-4b46-bfb4-7b91e3b19465/main/",
+        "error": null,
+        "finished_at": "2026-08-05T18:49:07.336094Z",
+        "started_at": "2026-08-05T18:43:03.339117Z",
+        "step_name": "main",
+        "verifier_result": {
+          "checks": [
+            {
+              "detail": {},
+              "duration_sec": null,
+              "message": null,
+              "name": "terminal-bench-test.sh",
+              "passed": true,
+              "score": null
+            }
+          ],
+          "confidence": null,
+          "error": null,
+          "rewards": {
+            "passed": 1.0
+          },
+          "structured": {
+            "exit_code": 0,
+            "loom_verifier_audit": {
+              "artifacts": [
+                {
+                  "kind": "stdout_stderr",
+                  "path": ".loom/verifier/script.log",
+                  "truncated": false
+                },
+                {
+                  "kind": "meta",
+                  "path": ".loom/verifier/script.log.meta.json"
+                },
+                {
+                  "kind": "scoring_json",
+                  "path": ".loom/verifier/output.json"
+                }
+              ],
+              "duration_sec": 2.39015262599969,
+              "kept_bytes": 1393,
+              "original_bytes": 1393,
+              "persisted": true,
+              "return_code": 0,
+              "schema_version": "1",
+              "summary": " kB)\nDownloading iniconfig-2.3.0-py3-none-any.whl (7.5 kB)\nDownloading packaging-26.3-py3-none-any.whl (129 kB)\nDownloading pygments-2.20.0-py3-none-any.whl (1.2 MB)\n   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 48.3 MB/s  0:00:00\nInstalling collected packages: pygments, pluggy, packaging, iniconfig, pytest\n\nSuccessfully installed iniconfig-2.3.0 packaging-26.3 pluggy-1.6.0 pygments-2.20.0 pytest-9.1.1\n...                                                                      [100%]\n3 passed in 0.46s",
+              "truncated": false
+            },
+            "reward": 1
+          }
+        }
+      }
+    ],
+    "task_checksum": "c75707ee722ee9d1f37bb4f73c9700c177d42a551ccd07333860860b40da9cb9",
+    "task_id": "analyticrayrenderershadowvalidation2",
+    "team_id": "bbce1c49-8d6b-429c-a338-de37a6b533b7",
+    "trajectory_sha256": "73b31676b3a5c299bc5ea5600eae69d2c0dce0e23990374a9b7e48715530b204",
+    "trajectory_size_bytes": 84361,
+    "trajectory_uri": "s3://trajectories/bbce1c49-8d6b-429c-a338-de37a6b533b7/3bd5373e-0936-4b46-bfb4-7b91e3b19465/events.jsonl"
+  }
+}

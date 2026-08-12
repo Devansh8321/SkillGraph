@@ -1,0 +1,11 @@
+{
+  "llm_calls_count": 4,
+  "reward": 1.0,
+  "schema_version": "1",
+  "selection_priority": 0,
+  "selection_source": "main",
+  "task_id": "ts/9b1de3bf-9655-489a-813f-e8a7adf81290/source-useful-5003-realistic-100-20260709t084445z/tasks/shard000__software_development__shelltasktrackercli",
+  "total_completion_tokens": 2449,
+  "total_prompt_tokens": 13989,
+  "trial_id": "0fc09309-3730-4b8e-8dd1-0bf9e940e462"
+}

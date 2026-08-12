@@ -1,0 +1,5 @@
+# Stage D Phase 1 — install on lux GPU hosts only
+#   pip install -r requirements-embed.txt
+# or: pip install -e '.[embed]'
+torch
+sentence-transformers>=3.0.0

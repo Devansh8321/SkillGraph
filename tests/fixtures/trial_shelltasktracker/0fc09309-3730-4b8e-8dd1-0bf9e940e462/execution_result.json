@@ -1,0 +1,191 @@
+{
+  "batch_id": "3e74d4f9-37e7-4a9b-984d-b50673836324",
+  "failure_message": null,
+  "failure_reason": null,
+  "finished_at": "2026-07-30T18:01:45.925637+00:00",
+  "result": {
+    "agent": {
+      "mode": "in-box",
+      "model": {
+        "hf_execution": "local-vllm",
+        "local_server": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "name": "glm-5.1",
+        "provider": "openai",
+        "region": null,
+        "source": "api",
+        "tier": null
+      },
+      "name": "terminus-2",
+      "version": "1.0"
+    },
+    "aggregate_reward": 1.0,
+    "artifacts_prefix": null,
+    "atif_schema_version": "1.7",
+    "atif_sha256": "4b42c7ca3f5d5224208409366de728c09d32429f1130d4b2fb7133a6981b7f23",
+    "atif_size_bytes": 1048,
+    "atif_uri": "s3://trajectories/9b1de3bf-9655-489a-813f-e8a7adf81290/0fc09309-3730-4b8e-8dd1-0bf9e940e462/atif.json",
+    "config": {
+      "agent_model": {
+        "hf_execution": "local-vllm",
+        "local_server": null,
+        "max_input_tokens": null,
+        "max_output_tokens": null,
+        "name": "glm-5.1",
+        "provider": "openai",
+        "region": null,
+        "source": "api",
+        "tier": null
+      },
+      "agent_name": "terminus-2",
+      "agent_timeout_multiplier": 1.0,
+      "baseline_network_policy_override": null,
+      "delete_env": true,
+      "env_build_timeout_multiplier": 1.0,
+      "extra_mcp_servers": [],
+      "extra_skills": [],
+      "family_run": null,
+      "force_build": false,
+      "override_agent_timeout_sec": null,
+      "override_env_build_timeout_sec": null,
+      "override_verifier_timeout_sec": null,
+      "request_params": {},
+      "retry": {
+        "backoff": {
+          "base_sec": 30.0,
+          "jitter": 0.2,
+          "max_sec": 600.0,
+          "multiplier": 2.0
+        },
+        "max_attempts": 3,
+        "retry_on": [
+          "provider_transport_disconnect",
+          "node_setup_health",
+          "gateway_error"
+        ]
+      },
+      "schema_version": "1",
+      "skip_verifier": false,
+      "submit_priority": 100,
+      "verifier_env_mode": null,
+      "verifier_timeout_multiplier": 1.0
+    },
+    "cost_usd": 0.0,
+    "failure_message": null,
+    "failure_reason": null,
+    "finished_at": "2026-07-30T18:01:45.845323Z",
+    "id": "0fc09309-3730-4b8e-8dd1-0bf9e940e462",
+    "reward": {
+      "passed": 1.0
+    },
+    "schema_version": "1",
+    "started_at": "2026-07-30T18:00:54.408865Z",
+    "state": "succeeded",
+    "steps": [
+      {
+        "artifacts": [
+          {
+            "blocked_reason": null,
+            "bucket": "artifacts",
+            "content_hash": "sha256:dd39336f87fc29f4ee701e0c8cec0f267c5a31af173b283b6a34fdc0cd7ea6cc",
+            "key": "9b1de3bf-9655-489a-813f-e8a7adf81290/0fc09309-3730-4b8e-8dd1-0bf9e940e462/main/.loom/agent/trajectory.json",
+            "share_status": "shared",
+            "size": 24270,
+            "step_name": "main"
+          },
+          {
+            "blocked_reason": null,
+            "bucket": "artifacts",
+            "content_hash": "sha256:2f697d57f42f656c648b95c5abfda999f31f40f4c32fe1afa6385dc8e5076fc9",
+            "key": "9b1de3bf-9655-489a-813f-e8a7adf81290/0fc09309-3730-4b8e-8dd1-0bf9e940e462/main/.loom/verifier/script.log",
+            "share_status": "shared",
+            "size": 1773,
+            "step_name": "main"
+          },
+          {
+            "blocked_reason": null,
+            "bucket": "artifacts",
+            "content_hash": "sha256:f054ab28426441a6a14a5d8c8e63df80e6cb8041c48541d99b0cb6f90cd31528",
+            "key": "9b1de3bf-9655-489a-813f-e8a7adf81290/0fc09309-3730-4b8e-8dd1-0bf9e940e462/main/.loom/verifier/script.log.meta.json",
+            "share_status": "shared",
+            "size": 276,
+            "step_name": "main"
+          },
+          {
+            "blocked_reason": null,
+            "bucket": "artifacts",
+            "content_hash": "sha256:beab521f8140bc1bb881d50a5f83f3a292a1ac1049d83fffa847748a66e769ad",
+            "key": "9b1de3bf-9655-489a-813f-e8a7adf81290/0fc09309-3730-4b8e-8dd1-0bf9e940e462/main/.loom/verifier/output.json",
+            "share_status": "shared",
+            "size": 124,
+            "step_name": "main"
+          }
+        ],
+        "artifacts_uri": "s3://artifacts/9b1de3bf-9655-489a-813f-e8a7adf81290/0fc09309-3730-4b8e-8dd1-0bf9e940e462/main/",
+        "error": null,
+        "finished_at": "2026-07-30T18:01:45.460963Z",
+        "started_at": "2026-07-30T18:00:59.144033Z",
+        "step_name": "main",
+        "verifier_result": {
+          "checks": [
+            {
+              "detail": {},
+              "duration_sec": null,
+              "message": null,
+              "name": "terminal-bench-test.sh",
+              "passed": true,
+              "score": null
+            }
+          ],
+          "confidence": null,
+          "error": null,
+          "rewards": {
+            "passed": 1.0
+          },
+          "structured": {
+            "exit_code": 0,
+            "loom_verifier_audit": {
+              "artifacts": [
+                {
+                  "kind": "stdout_stderr",
+                  "path": ".loom/verifier/script.log",
+                  "truncated": false
+                },
+                {
+                  "kind": "meta",
+                  "path": ".loom/verifier/script.log.meta.json"
+                },
+                {
+                  "kind": "scoring_json",
+                  "path": ".loom/verifier/output.json"
+                }
+              ],
+              "duration_sec": 2.877424071994028,
+              "kept_bytes": 1773,
+              "original_bytes": 1773,
+              "persisted": true,
+              "return_code": 0,
+              "schema_version": "1",
+              "summary": "1.6.0 pygments-2.20.0 pytest-9.1.1\n.............................                                            [100%]\n29 passed in 0.12s\n--- stderr ---\nWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.",
+              "truncated": false
+            },
+            "reward": 1
+          }
+        }
+      }
+    ],
+    "task_checksum": "9e33fc88271ba355a2850c507d8dde9c5f2a78dba3f53eabaab05946bfc606fa",
+    "task_id": "shard000__software_development__shelltasktrackercli",
+    "team_id": "9b1de3bf-9655-489a-813f-e8a7adf81290",
+    "trajectory_sha256": "b50adf19b4b1c1fc25929da1d046e3990e278ab2c5b9da375f27d34f0dfab952",
+    "trajectory_size_bytes": 34524,
+    "trajectory_uri": "s3://trajectories/9b1de3bf-9655-489a-813f-e8a7adf81290/0fc09309-3730-4b8e-8dd1-0bf9e940e462/events.jsonl"
+  },
+  "reward": 1.0,
+  "schema_version": "1",
+  "started_at": "2026-07-30T18:00:54.460354+00:00",
+  "state": "succeeded",
+  "task_id": "ts/9b1de3bf-9655-489a-813f-e8a7adf81290/source-useful-5003-realistic-100-20260709t084445z/tasks/shard000__software_development__shelltasktrackercli",
+  "trial_id": "0fc09309-3730-4b8e-8dd1-0bf9e940e462"
+}

@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://skillgraph.local/schemas/turn-delta.v1.schema.json",
+  "title": "SkillGraph per-turn semantic delta",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "trajectory_id",
+    "turn_id",
+    "pre_boundary_id",
+    "no_substantive_transition",
+    "assertion_operations",
+    "skill_applications",
+    "open_hypotheses",
+    "ambiguities"
+  ],
+  "properties": {
+    "schema_version": {"const": "skillgraph.turn-delta.v1"},
+    "trajectory_id": {"type": "string", "minLength": 1},
+    "turn_id": {"type": "string", "minLength": 1},
+    "pre_boundary_id": {"type": "string", "minLength": 1},
+    "no_substantive_transition": {"type": "boolean"},
+    "assertion_operations": {
+      "type": "array",
+      "maxItems": 12,
+      "items": {"$ref": "#/$defs/assertionOperation"}
+    },
+    "skill_applications": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {"$ref": "#/$defs/skillApplication"}
+    },
+    "open_hypotheses": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {"type": "string", "minLength": 1, "maxLength": 500}
+    },
+    "ambiguities": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {"type": "string", "minLength": 1, "maxLength": 500}
+    }
+  },
+  "$defs": {
+    "subject": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "ref"],
+      "properties": {
+        "type": {
+          "enum": [
+            "environment", "repository", "filesystem", "artifact", "service",
+            "process", "dataset", "configuration", "runtime_capability",
+            "agent_knowledge", "task_requirement"
+          ]
+        },
+        "ref": {"type": "string", "minLength": 1, "maxLength": 512}
+      }
+    },
+    "assertion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "local_id", "subject", "predicate", "object", "object_type", "modality",
+        "confidence", "evidence_ids", "rationale"
+      ],
+      "properties": {
+        "local_id": {"type": "string", "pattern": "^new-a-[1-9][0-9]*$"},
+        "subject": {"$ref": "#/$defs/subject"},
+        "predicate": {"type": "string", "pattern": "^[a-z][a-z0-9_]{1,100}$"},
+        "object": true,
+        "object_type": {"enum": ["boolean", "string", "number", "enum", "set", "structured", "unknown"]},
+        "modality": {"enum": ["observed", "inferred", "goal_required", "unknown"]},
+        "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+        "evidence_ids": {
+          "type": "array", "minItems": 1, "maxItems": 12, "uniqueItems": true,
+          "items": {"type": "string", "minLength": 1}
+        },
+        "rationale": {"type": "string", "minLength": 1, "maxLength": 500}
+      }
+    },
+    "assertionOperation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["operation"],
+      "properties": {
+        "operation": {"enum": ["add", "supersede", "invalidate"]},
+        "predecessor_assertion_id": {"type": "string", "minLength": 1},
+        "new_assertion": {"$ref": "#/$defs/assertion"},
+        "reason": {"type": "string", "minLength": 1, "maxLength": 500}
+      }
+    },
+    "skillApplication": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "local_id", "description", "kind", "pre_assertion_ids", "post_assertion_refs",
+        "evidence_ids", "outcome_status", "confidence"
+      ],
+      "properties": {
+        "local_id": {"type": "string", "pattern": "^new-s-[1-9][0-9]*$"},
+        "description": {"type": "string", "minLength": 8, "maxLength": 180},
+        "kind": {
+          "enum": [
+            "inspection", "diagnosis", "construction", "mutation", "repair",
+            "execution", "validation", "recovery", "reporting", "other"
+          ]
+        },
+        "pre_assertion_ids": {
+          "type": "array", "minItems": 1, "maxItems": 8, "uniqueItems": true,
+          "items": {"type": "string", "minLength": 1}
+        },
+        "post_assertion_refs": {
+          "type": "array", "minItems": 1, "maxItems": 8, "uniqueItems": true,
+          "items": {"type": "string", "pattern": "^new-a-[1-9][0-9]*$"}
+        },
+        "evidence_ids": {
+          "type": "array", "minItems": 1, "maxItems": 12, "uniqueItems": true,
+          "items": {"type": "string", "minLength": 1}
+        },
+        "outcome_status": {
+          "enum": ["supported", "partially_supported", "attempted_but_unconfirmed", "failed", "ambiguous"]
+        },
+        "confidence": {"type": "number", "minimum": 0, "maximum": 1}
+      }
+    }
+  }
+}

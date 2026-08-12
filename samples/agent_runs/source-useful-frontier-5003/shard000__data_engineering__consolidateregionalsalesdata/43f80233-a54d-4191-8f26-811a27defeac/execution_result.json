@@ -1,0 +1,179 @@
+{
+  "agent": {
+    "mode": "in-box",
+    "model": {
+      "hf_execution": "local-vllm",
+      "local_server": null,
+      "max_input_tokens": null,
+      "max_output_tokens": null,
+      "name": "glm-5.2-thinking",
+      "provider": "openai",
+      "region": null,
+      "source": "api",
+      "tier": null
+    },
+    "name": "terminus-2",
+    "version": "1.0"
+  },
+  "aggregate_reward": 1.0,
+  "artifacts_prefix": null,
+  "atif_schema_version": "1.7",
+  "atif_sha256": "e80ab3061dedd13de8ae33d7d768cf9b6c0790f20d52dd6bbca78eb65373de4f",
+  "atif_size_bytes": 1069,
+  "atif_uri": "s3://trajectories/9b1de3bf-9655-489a-813f-e8a7adf81290/43f80233-a54d-4191-8f26-811a27defeac/atif.json",
+  "config": {
+    "agent_model": {
+      "hf_execution": "local-vllm",
+      "local_server": null,
+      "max_input_tokens": null,
+      "max_output_tokens": null,
+      "name": "glm-5.2-thinking",
+      "provider": "openai",
+      "region": null,
+      "source": "api",
+      "tier": null
+    },
+    "agent_name": "terminus-2",
+    "agent_timeout_multiplier": 1.0,
+    "baseline_network_policy_override": null,
+    "delete_env": true,
+    "env_build_timeout_multiplier": 1.0,
+    "extra_mcp_servers": [],
+    "extra_skills": [],
+    "family_run": null,
+    "force_build": false,
+    "override_agent_timeout_sec": 9000.0,
+    "override_env_build_timeout_sec": null,
+    "override_verifier_timeout_sec": null,
+    "request_params": {},
+    "retry": {
+      "backoff": {
+        "base_sec": 30.0,
+        "jitter": 0.2,
+        "max_sec": 600.0,
+        "multiplier": 2.0
+      },
+      "max_attempts": 3,
+      "retry_on": [
+        "gateway_error",
+        "node_setup_health",
+        "provider_transport_disconnect"
+      ]
+    },
+    "schema_version": "1",
+    "skip_verifier": false,
+    "submit_priority": 100,
+    "verifier_env_mode": null,
+    "verifier_timeout_multiplier": 1.0
+  },
+  "cost_usd": 0.0,
+  "failure_message": null,
+  "failure_reason": null,
+  "finished_at": "2026-07-31T23:31:56.573668Z",
+  "id": "43f80233-a54d-4191-8f26-811a27defeac",
+  "reward": {
+    "passed": 1.0
+  },
+  "schema_version": "1",
+  "started_at": "2026-07-31T23:18:06.098441Z",
+  "state": "succeeded",
+  "steps": [
+    {
+      "artifacts": [
+        {
+          "blocked_reason": null,
+          "bucket": "artifacts",
+          "content_hash": "sha256:7de1753506e958003dbb7be96f49ee32dd5e79c2c6efa853b9870691d4e17fbb",
+          "key": "9b1de3bf-9655-489a-813f-e8a7adf81290/43f80233-a54d-4191-8f26-811a27defeac/main/.loom/agent/trajectory.json",
+          "share_status": "shared",
+          "size": 98878,
+          "step_name": "main"
+        },
+        {
+          "blocked_reason": null,
+          "bucket": "artifacts",
+          "content_hash": "sha256:26666e4d72de7cb0be4cc47a6b97b27f0432eb2c406475ff7bb32800a013cefd",
+          "key": "9b1de3bf-9655-489a-813f-e8a7adf81290/43f80233-a54d-4191-8f26-811a27defeac/main/.loom/verifier/script.log",
+          "share_status": "shared",
+          "size": 2515,
+          "step_name": "main"
+        },
+        {
+          "blocked_reason": null,
+          "bucket": "artifacts",
+          "content_hash": "sha256:a356aea41144952c5ff4adf005829c395c97ccf2661317ddf49530885ada2c76",
+          "key": "9b1de3bf-9655-489a-813f-e8a7adf81290/43f80233-a54d-4191-8f26-811a27defeac/main/.loom/verifier/script.log.meta.json",
+          "share_status": "shared",
+          "size": 276,
+          "step_name": "main"
+        },
+        {
+          "blocked_reason": null,
+          "bucket": "artifacts",
+          "content_hash": "sha256:beab521f8140bc1bb881d50a5f83f3a292a1ac1049d83fffa847748a66e769ad",
+          "key": "9b1de3bf-9655-489a-813f-e8a7adf81290/43f80233-a54d-4191-8f26-811a27defeac/main/.loom/verifier/output.json",
+          "share_status": "shared",
+          "size": 124,
+          "step_name": "main"
+        }
+      ],
+      "artifacts_uri": "s3://artifacts/9b1de3bf-9655-489a-813f-e8a7adf81290/43f80233-a54d-4191-8f26-811a27defeac/main/",
+      "error": null,
+      "finished_at": "2026-07-31T23:31:56.236913Z",
+      "started_at": "2026-07-31T23:18:15.996862Z",
+      "step_name": "main",
+      "verifier_result": {
+        "checks": [
+          {
+            "detail": {},
+            "duration_sec": null,
+            "message": null,
+            "name": "terminal-bench-test.sh",
+            "passed": true,
+            "score": null
+          }
+        ],
+        "confidence": null,
+        "error": null,
+        "rewards": {
+          "passed": 1.0
+        },
+        "structured": {
+          "exit_code": 0,
+          "loom_verifier_audit": {
+            "artifacts": [
+              {
+                "kind": "stdout_stderr",
+                "path": ".loom/verifier/script.log",
+                "truncated": false
+              },
+              {
+                "kind": "meta",
+                "path": ".loom/verifier/script.log.meta.json"
+              },
+              {
+                "kind": "scoring_json",
+                "path": ".loom/verifier/output.json"
+              }
+            ],
+            "duration_sec": 5.466742782999063,
+            "kept_bytes": 2515,
+            "original_bytes": 2515,
+            "persisted": true,
+            "return_code": 0,
+            "schema_version": "1",
+            "summary": "1.6.0 pygments-2.20.0 pytest-9.1.1\n...............                                                          [100%]\n15 passed in 3.89s\n--- stderr ---\nWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.",
+            "truncated": false
+          },
+          "reward": 1
+        }
+      }
+    }
+  ],
+  "task_checksum": "8fdfed83cb705b2756cf994065256557fe1fb1a208760666df8fefc519b6c84f",
+  "task_id": "shard000__data_engineering__consolidateregionalsalesdata",
+  "team_id": "9b1de3bf-9655-489a-813f-e8a7adf81290",
+  "trajectory_sha256": "860fa5d78c9a3e008354620b5fdafe87d09570fd4afbee220d05f6df4ef19724",
+  "trajectory_size_bytes": 113148,
+  "trajectory_uri": "s3://trajectories/9b1de3bf-9655-489a-813f-e8a7adf81290/43f80233-a54d-4191-8f26-811a27defeac/events.jsonl"
+}

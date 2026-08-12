@@ -1,0 +1,11 @@
+{
+  "llm_calls_count": 6,
+  "reward": 1.0,
+  "schema_version": "1",
+  "selection_priority": 0,
+  "selection_source": "main",
+  "task_id": "strict-pass-39-20260805/path-tracing/analyticrayrenderershadowvalidation",
+  "total_completion_tokens": 7722,
+  "total_prompt_tokens": 38852,
+  "trial_id": "10147dcb-f14e-4dd2-aec6-a4235a510490"
+}
